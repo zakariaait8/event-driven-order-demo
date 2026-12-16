@@ -1,0 +1,8 @@
+{
+  "OrderPlaced": {
+    "orderId": "ORD-102",
+    "customerEmail": "zaitkhazant@gmail.com",
+    "items": "Mouse",
+    "timestamp": "2026-12-16T21:14:47.940Z"
+  }
+}
